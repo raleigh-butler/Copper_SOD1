@@ -1,0 +1,250 @@
+accession,end,feature_type,gene,genome_id,genome_name,na_length,patric_id,product,refseq_locus_tag,start,strand,taxon_id,search_term
+NC_015856,3504974,CDS,copA,1005048.3,Collimonas fungivorans Ter331,1371,fig|1005048.3.peg.3063,Multicopper oxidase,CFU_2966,3503604,+,1005048,copA
+NC_015856,3504974,CDS,copA,1005048.3,Collimonas fungivorans Ter331,1392,,putative oxidase copper oxidase,CFU_2966,3503583,+,1005048,copA
+CP003218,2832278,CDS,copA,1006551.4,Klebsiella oxytoca KCTC 1686,2502,,copper exporting ATPase,KOX_13115,2829777,-,1006551,copA
+CP003218,2832278,CDS,copA,1006551.4,Klebsiella oxytoca KCTC 1686,2502,fig|1006551.4.peg.2637,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",KOX_13115,2829777,-,1006551,copA
+NC_015663,2797099,CDS,copA,1028307.3,Enterobacter aerogenes KCTC 2190,2502,,copper exporting ATPase,EAE_13050,2794598,-,1028307,copA
+NC_015663,2797099,CDS,copA,1028307.3,Enterobacter aerogenes KCTC 2190,2502,fig|1028307.3.peg.2604,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",EAE_13050,2794598,-,1028307,copA
+CP002901,3356477,CDS,copA,1051632.5,Sulfobacillus acidophilus TPY,2427,fig|1051632.5.peg.3521,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",TPY_3611,3354051,-,1051632,copA
+CP002901,3356477,CDS,copA,1051632.5,Sulfobacillus acidophilus TPY,2427,,copper-translocating P-type ATPase,TPY_3611,3354051,-,1051632,copA
+CAOS01000003,61915,CDS,copA,1121428.3,Desulfotomaculum hydrothermale Lam5 = DSM 18033,2427,fig|1121428.3.peg.315,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",DESHY_110070,59489,-,1121428,copA
+CAOS01000003,61915,CDS,copA,1121428.3,Desulfotomaculum hydrothermale Lam5 = DSM 18033,2427,,Copper-exporting P-type ATPase A,DESHY_110070,59489,-,1121428,copA
+NC_016943,3230677,CDS,copA,1146883.3,Blastococcus saxobsidens DD2,2331,,copper-transporting P-type ATPase,BLASA_3357,3228347,+,1146883,copA
+NC_016943,3230677,CDS,copA,1146883.3,Blastococcus saxobsidens DD2,2331,fig|1146883.3.peg.3124,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",BLASA_3357,3228347,+,1146883,copA
+CP003488,1001840,CDS,copA,1157951.4,Providencia stuartii MRSN 2154,2946,,copper exporting ATPase,S70_04860,998895,+,1157951,copA
+CP003488,1001840,CDS,copA,1157951.4,Providencia stuartii MRSN 2154,2946,fig|1157951.4.peg.962,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",S70_04860,998895,+,1157951,copA
+CP003493,256570,CDS,copA,1171373.8,Propionibacterium acidipropionici ATCC 4875,2010,,Copper-exporting ATPase CopA,PACID_02370,254561,-,1171373,copA
+CP003493,256570,CDS,copA,1171373.8,Propionibacterium acidipropionici ATCC 4875,2010,fig|1171373.8.peg.237,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",PACID_02370,254561,-,1171373,copA
+BAGZ01000022,118887,CDS,copA,1184607.3,Austwickia chelonae NBRC 105200,2430,,copper-transporting ATPase CopA,AUCHE_22_01040,116458,+,1184607,copA
+BAGZ01000022,118887,CDS,copA,1184607.3,Austwickia chelonae NBRC 105200,2430,fig|1184607.3.peg.3003,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",AUCHE_22_01040,116458,+,1184607,copA
+HE999757,3179428,CDS,copA,1234679.3,Carnobacterium maltaromaticum LMA28,2217,fig|1234679.3.peg.3176,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",BN424_3348,3177212,-,1234679,copA
+HE999757,3179428,CDS,copA,1234679.3,Carnobacterium maltaromaticum LMA28,2217,,copper-translocating P-type ATPase,BN424_3348,3177212,-,1234679,copA
+CP003989,1551589,CDS,copA [H],1255043.3,Thioalkalivibrio nitratireducens DSM 14787,2520,fig|1255043.3.peg.1581,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",TVNIR_1561,1549070,+,1255043,copA
+CP003989,1551589,CDS,copA [H],1255043.3,Thioalkalivibrio nitratireducens DSM 14787,2520,,Copper-translocating P-type ATPase,TVNIR_1561,1549070,+,1255043,copA
+CP005383,2439079,CDS,copA,1316932.3,Mannheimia haemolytica M42548,2193,fig|1316932.3.peg.2567,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",MHH_c26040,2436887,+,1316932,copA
+CP005383,2439079,CDS,copA,1316932.3,Mannheimia haemolytica M42548,2193,,copper-exporting P-type ATPase CopA,MHH_c26040,2436887,+,1316932,copA
+CP003170,4127661,CDS,copA,134676.3,Actinoplanes sp. SE50/110,2265,fig|134676.3.peg.3628,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",ACPL_3715,4125397,+,134676,copA
+CP003170,4127661,CDS,copA,134676.3,Actinoplanes sp. SE50/110,2265,,Cu2+-exporting ATPase,ACPL_3715,4125397,+,134676,copA
+NC_013855,481543,CDS,copA,137722.3,Azospirillum sp. B510,2481,,Cu2+-exporting ATPase,AZL_a03850,479063,+,137722,copA
+NC_013855,481543,CDS,copA,137722.3,Azospirillum sp. B510,2352,fig|137722.3.peg.3570,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",AZL_a03850,479192,+,137722,copA
+NC_010528,3304926,CDS,copA2,164546.7,Cupriavidus taiwanensis strain LMG 19424,2460,fig|164546.7.peg.3091,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",RALTA_A3123,3302467,-,164546,copA
+NC_010528,3304995,CDS,copA2,164546.7,Cupriavidus taiwanensis strain LMG 19424,2529,,copper transporting P-type ATPase,RALTA_A3123,3302467,-,164546,copA
+NC_010530,2136149,CDS,copA,164546.7,Cupriavidus taiwanensis strain LMG 19424,1905,,"CopA Copper-resistance transmembrane precursor, Cupredoxin domains",RALTA_B1968,2134245,-,164546,copA
+NC_010530,2136083,CDS,copA,164546.7,Cupriavidus taiwanensis strain LMG 19424,1839,fig|164546.7.peg.5404,Multicopper oxidase,RALTA_B1968,2134245,-,164546,copA
+NC_012108,4843386,CDS,copA,177437.4,Desulfobacterium autotrophicum HRM2,2481,fig|177437.4.peg.4468,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",HRM2_43200,4840906,+,177437,copA
+NC_012108,4843386,CDS,copA,177437.4,Desulfobacterium autotrophicum HRM2,2481,,CopA,HRM2_43200,4840906,+,177437,copA
+NC_008380,2565762,sig_peptide,copA,216596.11,Rhizobium leguminosarum bv. viciae 3841,69,,hypothetical protein,RL2434,2565694,-,216596,copA
+NC_008380,2565762,CDS,copA,216596.11,Rhizobium leguminosarum bv. viciae 3841,1347,,putative copper-containing oxidase subunit,RL2434,2564416,-,216596,copA
+NC_008380,2565687,CDS,copA,216596.11,Rhizobium leguminosarum bv. viciae 3841,1272,fig|216596.11.peg.3665,Multicopper oxidase,RL2434,2564416,-,216596,copA
+NC_012483,1435802,CDS,copA2,240015.3,Acidobacterium capsulatum ATCC 51196,1977,,copper resistance protein A,ACP_1215,1433826,-,240015,copA
+NC_012483,1435802,CDS,copA2,240015.3,Acidobacterium capsulatum ATCC 51196,1977,fig|240015.3.peg.1175,Multicopper oxidase,ACP_1215,1433826,-,240015,copA
+NC_012483,765048,CDS,copA1,240015.3,Acidobacterium capsulatum ATCC 51196,2034,,copper resistance protein A,ACP_0674,763015,-,240015,copA
+NC_012483,765048,CDS,copA1,240015.3,Acidobacterium capsulatum ATCC 51196,2034,fig|240015.3.peg.650,Multicopper oxidase,ACP_0674,763015,-,240015,copA
+NC_006569,415635,CDS,copA,246200.7,Ruegeria pomeroyi DSS-3,1944,,copper resistance protein A,SPOA0370,413692,-,246200,copA
+NC_006569,415539,CDS,copA,246200.7,Ruegeria pomeroyi DSS-3,1848,fig|246200.7.peg.4368,Multicopper oxidase,SPOA0370,413692,-,246200,copA
+NC_005861,138322,CDS,copA,264201.15,Candidatus Protochlamydia amoebophila UWE25,2190,,putative copper-transporting ATPase,pc0078,136133,+,264201,copA
+NC_005861,138322,CDS,copA,264201.15,Candidatus Protochlamydia amoebophila UWE25,2190,fig|264201.15.peg.84,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",pc0078,136133,+,264201,copA
+FO082060,192960,CDS,copA,271065.3,Methylomicrobium alcaliphilum strain 20Z,2436,fig|271065.3.peg.180,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",MEALZ_0172,190525,+,271065,copA
+FO082060,1888285,CDS,copA,271065.3,Methylomicrobium alcaliphilum strain 20Z,2256,,Copper-exporting P-type ATPase A,MEALZ_1645,1886030,+,271065,copA
+FO082060,192960,CDS,copA,271065.3,Methylomicrobium alcaliphilum strain 20Z,2451,,Copper-exporting P-type ATPase A,MEALZ_0172,190510,+,271065,copA
+FO082060,1888285,CDS,copA,271065.3,Methylomicrobium alcaliphilum strain 20Z,2256,fig|271065.3.peg.1689,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",MEALZ_1645,1886030,+,271065,copA
+NC_014034,1253503,CDS,copA2,272942.6,Rhodobacter capsulatus SB 1003,2421,fig|272942.6.peg.1203,Copper-translocating P-type ATPase (EC 3.6.3.4),RCAP_rcc01180,1251083,-,272942,copA
+NC_014034,1253503,CDS,copA2,272942.6,Rhodobacter capsulatus SB 1003,2421,,copper-transporting P-type ATPase-2,RCAP_rcc01180,1251083,-,272942,copA
+NC_014034,1123062,CDS,copA1,272942.6,Rhodobacter capsulatus SB 1003,2142,fig|272942.6.peg.1060,FUPA32 P-type ATPase,RCAP_rcc01042,1120921,+,272942,copA
+NC_014034,1123062,CDS,copA1,272942.6,Rhodobacter capsulatus SB 1003,2142,,copper-transporting P-type ATPase-1,RCAP_rcc01042,1120921,+,272942,copA
+NC_009778,2727459,CDS,copA,290339.8,Cronobacter sakazakii ATCC BAA-894,2508,,copper exporting ATPase,ESA_02780,2724952,+,290339,copA
+NC_009778,2727459,CDS,copA,290339.8,Cronobacter sakazakii ATCC BAA-894,2508,fig|290339.8.peg.2474,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",ESA_02780,2724952,+,290339,copA
+NC_007606,423506,CDS,copA,300267.13,Shigella dysenteriae Sd197,2505,fig|300267.13.peg.515,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",SDY_0434,421002,+,300267,copA
+NC_007606,423506,CDS,copA,300267.13,Shigella dysenteriae Sd197,2505,,copper exporting ATPase,SDY_0434,421002,+,300267,copA
+NC_014355,650127,CDS,copA,330214.5,Candidatus Nitrospira defluvii,2883,fig|330214.5.peg.644,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",NIDE0678,647245,+,330214,copA
+NC_014355,650127,CDS,copA,330214.5,Candidatus Nitrospira defluvii,2883,,copper-exporting ATPase,NIDE0678,647245,+,330214,copA
+NC_012491,383094,CDS,copA,358681.3,Brevibacillus brevis NBRC 100599,2421,fig|358681.3.peg.370,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",BBR47_03740,380674,+,358681,copA
+NC_012491,383094,CDS,copA,358681.3,Brevibacillus brevis NBRC 100599,2421,,copper-transporting P-type ATPase,BBR47_03740,380674,+,358681,copA
+NC_009434,3658707,CDS,copA,379731.5,Pseudomonas stutzeri A1501,1881,,copper resistance protein A,PST_3383,3656827,-,379731,copA
+NC_009434,3658527,CDS,copA,379731.5,Pseudomonas stutzeri A1501,1701,fig|379731.5.peg.3390,Multicopper oxidase,PST_3383,3656827,-,379731,copA
+NC_008800,3328599,CDS,copA,393305.7,Yersinia enterocolitica subsp. enterocolitica 8081,2757,fig|393305.7.peg.3257,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",YE3061,3325843,+,393305,copA
+NC_008800,3328599,CDS,copA,393305.7,Yersinia enterocolitica subsp. enterocolitica 8081,2757,,copper exporting ATPase,YE3061,3325843,+,393305,copA
+NC_012121,1609866,CDS,copA,396513.4,Staphylococcus carnosus subsp. carnosus TM300,2202,fig|396513.4.peg.1582,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",Sca_1585,1607665,-,396513,copA
+NC_012121,1609866,CDS,copA,396513.4,Staphylococcus carnosus subsp. carnosus TM300,2202,,putative copper-transporting P-type ATPase,Sca_1585,1607665,-,396513,copA
+NC_013892,1557198,CDS,copA,406818.4,Xenorhabdus bovienii SS-2004,2706,fig|406818.4.peg.1445,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",XBJ1_1595,1554493,+,406818,copA
+NC_013892,1557198,CDS,copA,406818.4,Xenorhabdus bovienii SS-2004,2748,,"P-type ATPase, copper transporting, phophatase-like domain",XBJ1_1595,1554451,+,406818,copA
+NC_011144,1186756,CDS,copA,450851.6,Phenylobacterium zucineum HLK1,1833,fig|450851.6.peg.1529,Multicopper oxidase,PHZ_c1052,1184924,-,450851,copA
+NC_011144,1186756,CDS,copA,450851.6,Phenylobacterium zucineum HLK1,1833,,copper-resistance protein A,PHZ_c1052,1184924,-,450851,copA
+NC_011143,256838,CDS,copA,450851.6,Phenylobacterium zucineum HLK1,1311,,copper resistance protein A,PHZ_p0217,255528,+,450851,copA
+NC_011143,256838,CDS,copA,450851.6,Phenylobacterium zucineum HLK1,1314,fig|450851.6.peg.230,Multicopper oxidase,PHZ_p0217,255525,+,450851,copA
+NC_014006,490966,CDS,copA,452662.3,Sphingobium japonicum UT26S,2358,fig|452662.3.peg.491,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",SJA_C1-04830,488609,-,452662,copA
+NC_014006,725707,CDS,copA,452662.3,Sphingobium japonicum UT26S,2340,fig|452662.3.peg.707,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",SJA_C1-07120,723368,-,452662,copA
+NC_014006,513455,CDS,copA,452662.3,Sphingobium japonicum UT26S,1707,,copper resistance protein CopA,SJA_C1-05060,511749,-,452662,copA
+NC_014006,490966,CDS,copA,452662.3,Sphingobium japonicum UT26S,2358,,cation transport ATPase,SJA_C1-04830,488609,-,452662,copA
+NC_014006,540006,CDS,copA,452662.3,Sphingobium japonicum UT26S,2502,,cation transport ATPase,SJA_C1-05320,537505,-,452662,copA
+NC_014006,725707,CDS,copA,452662.3,Sphingobium japonicum UT26S,2340,,cation transport ATPase,SJA_C1-07120,723368,-,452662,copA
+NC_014006,2339765,CDS,copA,452662.3,Sphingobium japonicum UT26S,1704,,copper resistance protein CopA,SJA_C1-23230,2338062,-,452662,copA
+NC_014006,2339765,CDS,copA,452662.3,Sphingobium japonicum UT26S,1704,fig|452662.3.peg.2192,Multicopper oxidase,SJA_C1-23230,2338062,-,452662,copA
+NC_014006,540006,CDS,copA,452662.3,Sphingobium japonicum UT26S,2502,fig|452662.3.peg.539,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",SJA_C1-05320,537505,-,452662,copA
+NC_014006,513455,CDS,copA,452662.3,Sphingobium japonicum UT26S,1707,fig|452662.3.peg.514,Multicopper oxidase,SJA_C1-05060,511749,-,452662,copA
+NC_012796,4311322,CDS,copA,573370.3,Desulfovibrio magneticus RS-1,1425,fig|573370.3.peg.3573,Multicopper oxidase,DMR_38070,4309898,+,573370,copA
+NC_012796,4311322,CDS,copA,573370.3,Desulfovibrio magneticus RS-1,1425,,multicopper oxidase,DMR_38070,4309898,+,573370,copA
+NZ_GG697129,329160,CDS,copA,585506.3,Weissella paramesenteroides ATCC 33313,1917,fig|585506.3.peg.882,Copper-translocating P-type ATPase (EC 3.6.3.4),HMPREF0877_0521,327244,-,585506,copA
+NZ_GG697129,329160,CDS,copA,585506.3,Weissella paramesenteroides ATCC 33313,1917,,,HMPREF0877_0521,327244,-,585506,copA
+NC_014103,1903428,CDS,copA,592022.4,Bacillus megaterium DSM 319,2418,,copper-translocating P-type ATPase,BMD_1896,1901011,+,592022,copA
+NC_014103,1903428,CDS,copA,592022.4,Bacillus megaterium DSM 319,2418,fig|592022.4.peg.1842,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",BMD_1896,1901011,+,592022,copA
+CP001397,768817,CDS,copA,592029.3,Nonlabens dokdonensis DSW-6,2385,fig|592029.3.peg.722,Multicopper oxidase,DDD_0728,766433,+,592029,copA
+CP001397,768817,CDS,copA,592029.3,Nonlabens dokdonensis DSW-6,2385,,copper resistance protein,DDD_0728,766433,+,592029,copA
+CP001560,2924164,CDS,copA,630626.3,Shimwellia blattae DSM 4481 = NBRC 105725,2517,,copper-transporting P-type ATPase,EBL_c28410,2921648,+,630626,copA
+CP001560,2924164,CDS,copA,630626.3,Shimwellia blattae DSM 4481 = NBRC 105725,2517,fig|630626.3.peg.2757,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",EBL_c28410,2921648,+,630626,copA
+NZ_GG694016,241291,CDS,copA,638301.3,Granulicatella adiacens ATCC 49175,2244,,,HMPREF0444_1822,239048,-,638301,copA
+NZ_GG694016,241291,CDS,copA,638301.3,Granulicatella adiacens ATCC 49175,2244,fig|638301.3.peg.901,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",HMPREF0444_1822,239048,-,638301,copA
+FO203503,168889,CDS,copA,651182.5,Desulfobacula toluolica Tol2,2448,fig|651182.5.peg.166,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",TOL2_C01340,166442,-,651182,copA
+FO203503,168889,CDS,copA,651182.5,Desulfobacula toluolica Tol2,2448,,CopA: copper-exporting P-type ATPase A,TOL2_C01340,166442,-,651182,copA
+FN543093,1180230,CDS,copA,693216.3,Cronobacter turicensis z3032,2508,fig|693216.3.peg.1063,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",Ctu_10910,1177723,-,693216,copA
+FN543093,1180245,CDS,copA,693216.3,Cronobacter turicensis z3032,2523,,Copper-exporting P-type ATPase A,Ctu_10910,1177723,-,693216,copA
+NC_013956,1194366,CDS,copA,706191.3,Pantoea ananatis LMG 20103,2511,fig|706191.3.peg.1072,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",PANA_1042,1191856,-,706191,copA
+NC_013956,1194366,CDS,copA,706191.3,Pantoea ananatis LMG 20103,2511,,CopA,PANA_1042,1191856,-,706191,copA
+NC_013971,1152686,CDS,copA,716540.3,Erwinia amylovora ATCC 49946,2508,fig|716540.3.peg.1029,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",EAM_1044,1150179,-,716540,copA
+NC_013971,1152686,CDS,copA,716540.3,Erwinia amylovora ATCC 49946,2508,,copper-transporting P-type ATPase,EAM_1044,1150179,-,716540,copA
+NC_014225,1232325,CDS,copA1,716544.4,Waddlia chondrophila WSU 86-1044,2181,fig|716544.4.peg.1116,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",wcw_1151,1230145,-,716544,copA
+NC_014225,1823927,CDS,copA2,716544.4,Waddlia chondrophila WSU 86-1044,2109,fig|716544.4.peg.1657,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",wcw_1709,1821819,-,716544,copA
+NC_014225,1823927,CDS,copA2,716544.4,Waddlia chondrophila WSU 86-1044,2109,,heavy metal translocating P-type ATPase,wcw_1709,1821819,-,716544,copA
+NC_014225,1232481,CDS,copA1,716544.4,Waddlia chondrophila WSU 86-1044,2337,,heavy metal translocating P-type ATPase,wcw_1151,1230145,-,716544,copA
+GG770409,1198014,CDS,copA,742159.3,Achromobacter piechaudii ATCC 43553,1905,,P-ATPase superfamily P-type ATPase copper transporter,HMPREF0004_1152,1196110,-,742159,copA
+GG770409,1198002,CDS,copA,742159.3,Achromobacter piechaudii ATCC 43553,1893,fig|742159.3.peg.2026,Multicopper oxidase,HMPREF0004_1152,1196110,-,742159,copA
+GG770409,1783057,CDS,copA2,742159.3,Achromobacter piechaudii ATCC 43553,1743,fig|742159.3.peg.2604,Multicopper oxidase,HMPREF0004_1696,1781315,+,742159,copA
+GG770409,1783057,CDS,copA2,742159.3,Achromobacter piechaudii ATCC 43553,1902,,CopA family copper resistance protein,HMPREF0004_1696,1781156,+,742159,copA
+NC_014318,7215136,CDS,copA,749927.5,Amycolatopsis mediterranei U32,2421,fig|749927.5.peg.6789,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",AMED_6527,7212716,-,749927,copA
+NC_014318,7223833,CDS,copA,749927.5,Amycolatopsis mediterranei U32,2271,fig|749927.5.peg.6799,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",AMED_6537,7221563,-,749927,copA
+NC_014318,7214944,CDS,copA,749927.5,Amycolatopsis mediterranei U32,2229,,copper-translocating P-type ATPase,AMED_6527,7212716,-,749927,copA
+NC_014318,7223833,CDS,copA,749927.5,Amycolatopsis mediterranei U32,2271,,copper-translocating P-type ATPase,AMED_6537,7221563,-,749927,copA
+NC_014323,1827915,CDS,copA,757424.7,Herbaspirillum seropedicae SmR1,1389,,multicopper oxidase,Hsero_1601,1826527,-,757424,copA
+NC_014323,1827915,CDS,copA,757424.7,Herbaspirillum seropedicae SmR1,1389,fig|757424.7.peg.1613,Multicopper oxidase,Hsero_1601,1826527,-,757424,copA
+NC_014323,1836457,CDS,copA,757424.7,Herbaspirillum seropedicae SmR1,2235,,heavy metal translocating P-type ATPase,Hsero_1608,1834223,-,757424,copA
+NC_014323,1836457,CDS,copA,757424.7,Herbaspirillum seropedicae SmR1,2235,fig|757424.7.peg.1620,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",Hsero_1608,1834223,-,757424,copA
+NC_016026,1248009,CDS,copA,856793.5,Micavibrio aeruginosavorus ARL-13,1863,fig|856793.5.peg.1192,Multicopper oxidase,MICA_1253,1246147,+,856793,copA
+NC_016026,1248009,CDS,copA,856793.5,Micavibrio aeruginosavorus ARL-13,1863,,copper resistance protein A,MICA_1253,1246147,+,856793,copA
+NC_014550,738018,CDS,copA,861360.3,Arthrobacter arilaitensis Re117,2004,,copper-exporting ATPase CopA,AARI_06660,736015,+,861360,copA
+NC_014550,738018,CDS,copA,861360.3,Arthrobacter arilaitensis Re117,1947,fig|861360.3.peg.726,Heavy-Metal transporting ATPase,AARI_06660,736072,+,861360,copA
+NZ_GL636062,2439929,CDS,copA,887898.3,Lautropia mirabilis ATCC 51599,2604,,,HMPREF0551_2076,2437326,-,887898,copA
+NZ_GL636062,2439929,CDS,copA,887898.3,Lautropia mirabilis ATCC 51599,2604,fig|887898.3.peg.1173,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",HMPREF0551_2076,2437326,-,887898,copA
+CP003418,2540847,CDS,copA,945713.3,Ignavibacterium album JCM 16511,2241,,Cation transport ATPase,IALB_2222,2538607,+,945713,copA
+CP003418,2540847,CDS,copA,945713.3,Ignavibacterium album JCM 16511,2241,fig|945713.3.peg.2228,"Lead, cadmium, zinc and mercury transporting ATPase (EC 3.6.3.3) (EC 3.6.3.5); Copper-translocating P-type ATPase (EC 3.6.3.4)",IALB_2222,2538607,+,945713,copA
+CP002901,2599811,CDS,sodA,1051632.5,Sulfobacillus acidophilus TPY,600,fig|1051632.5.peg.2728,Superoxide dismutase,TPY_2810,2599212,-,1051632,sodA
+CP002901,2599763,CDS,sodA,1051632.5,Sulfobacillus acidophilus TPY,552,,Superoxide dismutase,TPY_2810,2599212,-,1051632,sodA
+NC_016041,2512121,CDS,sodA,1085623.3,Glaciecola nitratireducens FR1064,582,fig|1085623.3.peg.2208,Superoxide dismutase [Fe] (EC 1.15.1.1),GNIT_2270,2511540,+,1085623,sodA
+NC_016041,2512121,CDS,sodA,1085623.3,Glaciecola nitratireducens FR1064,582,,superoxide dismutase,GNIT_2270,2511540,+,1085623,sodA
+HE796683,3532580,CDS,sodA,1166018.3,Fibrella aestuarina strain BUZ 2T,696,,"superoxide dismutase, Fe-Mn family",FAES_2851,3531885,-,651143,sodA
+HE796683,3532580,CDS,sodA,1166018.3,Fibrella aestuarina strain BUZ 2T,696,fig|1166018.3.peg.4619,Superoxide dismutase [Mn] (EC 1.15.1.1),FAES_2851,3531885,-,651143,sodA
+CP003493,2671578,CDS,sodA,1171373.8,Propionibacterium acidipropionici ATCC 4875,621,,Superoxide dismutase,PACID_25280,2670958,+,1171373,sodA
+CP003493,2671578,CDS,sodA,1171373.8,Propionibacterium acidipropionici ATCC 4875,621,fig|1171373.8.peg.2490,Superoxide dismutase [Mn] (EC 1.15.1.1),PACID_25280,2670958,+,1171373,sodA
+HE804045,549045,CDS,sodA,1179773.3,Saccharothrix espanaensis DSM 44229,630,fig|1179773.3.peg.545,Superoxide dismutase [Mn/Fe] (EC 1.15.1.1),BN6_05370,548416,-,1179773,sodA
+HE804045,549045,CDS,sodA,1179773.3,Saccharothrix espanaensis DSM 44229,630,,"Superoxide dismutase, Mn-dependent",BN6_05370,548416,-,1179773,sodA
+CAIT01000009,398022,CDS,sodA,1185876.3,Fibrisoma limi BUZ 3,702,fig|1185876.3.peg.4412,Superoxide dismutase [Mn] (EC 1.15.1.1),BN8_04669,397321,-,1185876,sodA
+CAIT01000009,398022,CDS,sodA,1185876.3,Fibrisoma limi BUZ 3,702,,"superoxide dismutase, Fe-Mn family",BN8_04669,397321,-,1185876,sodA
+HE999757,2075980,CDS,sodA,1234679.3,Carnobacterium maltaromaticum LMA28,609,,superoxide dismutase [Mn],BN424_2164,2075372,-,1234679,sodA
+HE999757,2075980,CDS,sodA,1234679.3,Carnobacterium maltaromaticum LMA28,609,fig|1234679.3.peg.2053,Superoxide dismutase [Mn] (EC 1.15.1.1),BN424_2164,2075372,-,1234679,sodA
+NC_012483,2640950,CDS,sodA,240015.3,Acidobacterium capsulatum ATCC 51196,612,,"superoxide dismutase, Mn",ACP_2273,2640339,-,240015,sodA
+NC_012483,2640950,CDS,sodA,240015.3,Acidobacterium capsulatum ATCC 51196,612,fig|240015.3.peg.2180,Superoxide dismutase [Mn] (EC 1.15.1.1),ACP_2273,2640339,-,240015,sodA
+NC_005027,3555747,CDS,sodA,243090.15,Rhodopirellula baltica SH 1,687,,Mn family superoxide dismutase,RB6688,3555061,+,243090,sodA
+NC_005027,3555747,CDS,sodA,243090.15,Rhodopirellula baltica SH 1,624,fig|243090.15.peg.3243,Superoxide dismutase [Mn] (EC 1.15.1.1),RB6688,3555124,+,243090,sodA
+NC_007606,3571407,CDS,sodA,300267.13,Shigella dysenteriae Sd197,627,fig|300267.13.peg.4533,Superoxide dismutase [Mn] (EC 1.15.1.1),SDY_3838,3570781,-,300267,sodA
+NC_007606,3571401,CDS,sodA,300267.13,Shigella dysenteriae Sd197,621,,superoxide dismutase,SDY_3838,3570781,-,300267,sodA
+NC_012560,3157199,CDS,sodA,322710.5,Azotobacter vinelandii DJ,543,,CU-Zn Superoxide dismutase,Avin_30470,3156657,+,322710,sodA
+NC_012560,3157199,CDS,sodA,322710.5,Azotobacter vinelandii DJ,543,fig|322710.5.peg.2878,Superoxide dismutase [Cu-Zn] precursor (EC 1.15.1.1),Avin_30470,3156657,+,322710,sodA
+NC_013454,283946,CDS,sodA,331104.5,Blattabacterium sp. (Blattella germanica) str. Bge,624,,superoxide dismutase (Mn/Fe),BLBBGE_293,283323,-,331104,sodA
+NC_013454,283946,CDS,sodA,331104.5,Blattabacterium sp. (Blattella germanica) str. Bge,624,fig|331104.5.peg.281,Superoxide dismutase [Mn] (EC 1.15.1.1),BLBBGE_293,283323,-,331104,sodA
+NC_010842,32598,CDS,sodA,355278.4,Leptospira biflexa serovar Patoc strain 'Patoc 1 (Ames)',573,,Superoxide dismutase,LBF_0029,32026,+,355278,sodA
+NC_010842,32598,CDS,sodA,355278.4,Leptospira biflexa serovar Patoc strain 'Patoc 1 (Ames)',573,fig|355278.4.peg.31,Superoxide dismutase [Fe] (EC 1.15.1.1),LBF_0029,32026,+,355278,sodA
+NC_012491,3246558,CDS,sodA,358681.3,Brevibacillus brevis NBRC 100599,615,,superoxide dismutase [Mn],BBR47_30620,3245944,-,358681,sodA
+NC_012491,3246558,CDS,sodA,358681.3,Brevibacillus brevis NBRC 100599,615,fig|358681.3.peg.3045,Superoxide dismutase [Mn] (EC 1.15.1.1),BBR47_30620,3245944,-,358681,sodA
+NC_012491,1062536,CDS,sodA,358681.3,Brevibacillus brevis NBRC 100599,609,,superoxide dismutase [Mn],BBR47_10190,1061928,+,358681,sodA
+NC_012491,1062536,CDS,sodA,358681.3,Brevibacillus brevis NBRC 100599,609,fig|358681.3.peg.1014,Superoxide dismutase [Mn] (EC 1.15.1.1),BBR47_10190,1061928,+,358681,sodA
+NC_008611,5566541,CDS,sodA,362242.7,Mycobacterium ulcerans Agy99,624,,superoxide dismutase [Fe] SodA,MUL_5018,5565918,+,362242,sodA
+NC_008611,5566541,CDS,sodA,362242.7,Mycobacterium ulcerans Agy99,624,fig|362242.7.peg.5782,Superoxide dismutase [Mn/Fe] (EC 1.15.1.1),MUL_5018,5565918,+,362242,sodA
+NC_011047,37929,CDS,sodA,37692.4,Candidatus Phytoplasma mali strain AT,615,,Superoxide dismutase,ATP_00030,37315,-,37692,sodA
+NC_011047,564629,CDS,sodA,37692.4,Candidatus Phytoplasma mali strain AT,615,fig|37692.4.peg.481,Superoxide dismutase [Mn] (EC 1.15.1.1),ATP_00468,564015,+,37692,sodA
+NC_011047,37929,CDS,sodA,37692.4,Candidatus Phytoplasma mali strain AT,615,fig|37692.4.peg.32,Superoxide dismutase [Mn] (EC 1.15.1.1),ATP_00030,37315,-,37692,sodA
+NC_011047,564629,CDS,sodA,37692.4,Candidatus Phytoplasma mali strain AT,615,,Superoxide dismutase,ATP_00468,564015,+,37692,sodA
+NC_012489,2391862,CDS,sodA,379066.3,Gemmatimonas aurantiaca T-27,606,fig|379066.3.peg.2099,Superoxide dismutase [Mn] (EC 1.15.1.1),GAU_2048,2391257,+,379066,sodA
+NC_012489,2391862,CDS,sodA,379066.3,Gemmatimonas aurantiaca T-27,606,,manganese superoxide dismutase,GAU_2048,2391257,+,379066,sodA
+NC_012489,245627,CDS,sodA,379066.3,Gemmatimonas aurantiaca T-27,624,,manganese superoxide dismutase,GAU_0203,245004,+,379066,sodA
+NC_012489,245627,CDS,sodA,379066.3,Gemmatimonas aurantiaca T-27,693,fig|379066.3.peg.203,Superoxide dismutase [Mn] (EC 1.15.1.1),GAU_0203,244935,+,379066,sodA
+NC_008800,4530723,CDS,sodA,393305.7,Yersinia enterocolitica subsp. enterocolitica 8081,624,,superoxide dismutase,YE4138,4530100,+,393305,sodA
+NC_008800,4530723,CDS,sodA,393305.7,Yersinia enterocolitica subsp. enterocolitica 8081,630,fig|393305.7.peg.4404,Superoxide dismutase [Mn] (EC 1.15.1.1),YE4138,4530094,+,393305,sodA
+NC_013892,60075,CDS,sodA,406818.4,Xenorhabdus bovienii SS-2004,627,fig|406818.4.peg.44,Superoxide dismutase [Mn] (EC 1.15.1.1),XBJ1_0051,59449,+,406818,sodA
+NC_013892,60075,CDS,sodA,406818.4,Xenorhabdus bovienii SS-2004,627,,"superoxide dismutase, manganese",XBJ1_0051,59449,+,406818,sodA
+NC_014006,2759863,CDS,sodA,452662.3,Sphingobium japonicum UT26S,615,fig|452662.3.peg.2600,Superoxide dismutase [Fe] (EC 1.15.1.1),SJA_C1-27550,2759249,+,452662,sodA
+NC_014006,2759863,CDS,sodA,452662.3,Sphingobium japonicum UT26S,615,,superoxide dismutase,SJA_C1-27550,2759249,+,452662,sodA
+NC_011999,1305155,CDS,sodA,458233.11,Macrococcus caseolyticus JCSC5402,600,fig|458233.11.peg.1328,Superoxide dismutase [Mn] (EC 1.15.1.1),MCCL_1200,1304556,-,458233,sodA
+NC_011999,1305155,CDS,sodA,458233.11,Macrococcus caseolyticus JCSC5402,600,,superoxide dismutase SodA,MCCL_1200,1304556,-,458233,sodA
+NC_014614,2079849,CDS,sodA,499177.3,Clostridium sticklandii DSM 519,612,fig|499177.3.peg.1938,Superoxide dismutase [Mn] (EC 1.15.1.1),CLOST_1948,2079238,-,499177,sodA
+NC_014614,2079849,CDS,sodA,499177.3,Clostridium sticklandii DSM 519,612,,"superoxide dismutase, mn",CLOST_1948,2079238,-,499177,sodA
+NC_014387,603016,CDS,sodA,515622.3,Butyrivibrio proteoclasticus B316,654,,superoxide dismutase SodA,bpr_I0467,602363,-,515622,sodA
+NC_014387,602980,CDS,sodA,515622.3,Butyrivibrio proteoclasticus B316,618,fig|515622.3.peg.464,Superoxide dismutase [Mn] (EC 1.15.1.1),bpr_I0467,602363,-,515622,sodA
+NZ_GG700723,730443,CDS,sodA,525280.3,Erysipelothrix rhusiopathiae ATCC 19414,612,fig|525280.3.peg.690,Superoxide dismutase [Mn] (EC 1.15.1.1),HMPREF0357_1643,729832,-,525280,sodA
+NZ_GG700723,730443,CDS,sodA,525280.3,Erysipelothrix rhusiopathiae ATCC 19414,612,,,HMPREF0357_1643,729832,-,525280,sodA
+NC_012526,950148,CDS,sodA,546414.3,Deinococcus deserti VCD115,624,,putative superoxide dismutase,Deide_07760,949525,+,546414,sodA
+NC_012526,950148,CDS,sodA,546414.3,Deinococcus deserti VCD115,624,fig|546414.3.peg.880,Superoxide dismutase [Mn] (EC 1.15.1.1),Deide_07760,949525,+,546414,sodA
+NC_016632,59662,CDS,sodA,568817.3,Serratia symbiotica str. 'Cinara cedri',630,,manganese superoxide dismutase,SCc_036,59033,+,568817,sodA
+NC_016632,59662,CDS,sodA,568817.3,Serratia symbiotica str. 'Cinara cedri',669,fig|568817.3.peg.37,Superoxide dismutase [Mn] (EC 1.15.1.1),SCc_036,58994,+,568817,sodA
+AP010969,558838,CDS,sodA,591365.3,Streptococcus intermedius JTH08,606,,manganese-dependent superoxide dismutase,SCIM_0493,558233,+,591365,sodA
+AP010969,558838,CDS,sodA,591365.3,Streptococcus intermedius JTH08,606,fig|591365.3.peg.545,Superoxide dismutase [Mn] (EC 1.15.1.1),SCIM_0493,558233,+,591365,sodA
+NC_014103,4351284,CDS,sodA,592022.4,Bacillus megaterium DSM 319,609,fig|592022.4.peg.4502,Superoxide dismutase [Mn] (EC 1.15.1.1),BMD_4502,4350676,-,592022,sodA
+NC_014103,4351284,CDS,sodA,592022.4,Bacillus megaterium DSM 319,609,,superoxide dismutase (Mn),BMD_4502,4350676,-,592022,sodA
+CP001397,1187000,CDS,sodA,592029.3,Nonlabens dokdonensis DSW-6,609,,superoxide dismutase,DDD_1102,1186392,+,592029,sodA
+CP001397,1187000,CDS,sodA,592029.3,Nonlabens dokdonensis DSW-6,609,fig|592029.3.peg.1091,Superoxide dismutase [Mn] (EC 1.15.1.1),DDD_1102,1186392,+,592029,sodA
+NC_010544,875579,CDS,sodA,59748.8,Candidatus Phytoplasma australiense,612,,Superoxide dismutase,PAa_0836,874968,-,59748,sodA
+NC_010544,875579,CDS,sodA,59748.8,Candidatus Phytoplasma australiense,612,fig|59748.8.peg.917,Superoxide dismutase [Mn] (EC 1.15.1.1),PAa_0836,874968,-,59748,sodA
+NC_013418,373813,CDS,sodA,600809.5,Blattabacterium sp. (Periplaneta americana) str. BPLAN,615,fig|600809.5.peg.345,Superoxide dismutase [Mn] (EC 1.15.1.1),BPLAN_347,373199,+,600809,sodA
+NC_013418,373813,CDS,sodA,600809.5,Blattabacterium sp. (Periplaneta americana) str. BPLAN,615,,"superoxide dismutase, iron/manganese-dependent",BPLAN_347,373199,+,600809,sodA
+NC_013799,1545152,CDS,sodA,608538.3,Hydrogenobacter thermophilus TK-6,636,,superoxide dismutase,HTH_1697,1544517,-,608538,sodA
+NC_013799,1545152,CDS,sodA,608538.3,Hydrogenobacter thermophilus TK-6,636,fig|608538.3.peg.1702,Superoxide dismutase [Mn] (EC 1.15.1.1); Superoxide dismutase [Fe] (EC 1.15.1.1); Superoxide dismutase ChrC,HTH_1697,1544517,-,608538,sodA
+CP001560,91461,CDS,sodA,630626.3,Shimwellia blattae DSM 4481 = NBRC 105725,621,fig|630626.3.peg.89,Superoxide dismutase [Mn] (EC 1.15.1.1),EBL_c00860,90841,+,630626,sodA
+CP001560,91461,CDS,sodA,630626.3,Shimwellia blattae DSM 4481 = NBRC 105725,627,,Mn dependent superoxide dismutase,EBL_c00860,90835,+,630626,sodA
+FP476056,1882179,CDS,sodA,63186.3,Zobellia galactanivorans strain Dsij,609,,Superoxide dismutase [Mn],zobellia_1583,1881571,+,63186,sodA
+FP476056,1882179,CDS,sodA,63186.3,Zobellia galactanivorans strain Dsij,609,fig|63186.3.peg.1570,Superoxide dismutase [Mn] (EC 1.15.1.1),zobellia_1583,1881571,+,63186,sodA
+NC_014335,5141510,CDS,sodA2,637380.6,Bacillus cereus biovar anthracis str. CI,627,,Mn containing superoxide dismutase,BACI_c54390,5140884,+,637380,sodA
+NC_014335,4004547,CDS,sodA1,637380.6,Bacillus cereus biovar anthracis str. CI,636,fig|637380.6.peg.4628,Superoxide dismutase [Mn] (EC 1.15.1.1),BACI_c42450,4003912,-,637380,sodA
+NC_014335,4004547,CDS,sodA1,637380.6,Bacillus cereus biovar anthracis str. CI,636,,Mn containing superoxide dismutase,BACI_c42450,4003912,-,637380,sodA
+NC_014335,5141510,CDS,sodA2,637380.6,Bacillus cereus biovar anthracis str. CI,627,fig|637380.6.peg.5845,Superoxide dismutase [Mn] (EC 1.15.1.1),BACI_c54390,5140884,+,637380,sodA
+NZ_GG694025,683071,CDS,sodA,638300.3,Cardiobacterium hominis ATCC 15826,612,,,HMPREF0198_0705,682460,-,638300,sodA
+NZ_GG694025,683071,CDS,sodA,638300.3,Cardiobacterium hominis ATCC 15826,612,fig|638300.3.peg.586,Superoxide dismutase [Mn] (EC 1.15.1.1),HMPREF0198_0705,682460,-,638300,sodA
+NZ_GG694017,121068,CDS,sodA,638301.3,Granulicatella adiacens ATCC 49175,609,,,HMPREF0444_0825,120460,-,638301,sodA
+NZ_GG694017,121068,CDS,sodA,638301.3,Granulicatella adiacens ATCC 49175,609,fig|638301.3.peg.1108,Superoxide dismutase [Mn] (EC 1.15.1.1),HMPREF0444_0825,120460,-,638301,sodA
+NC_013316,1802997,CDS,sodA,645463.3,Clostridium difficile R20291,705,fig|645463.3.peg.1633,Superoxide dismutase [Mn] (EC 1.15.1.1),CDR20291_1529,1802293,-,645463,sodA
+NC_013316,1802997,CDS,sodA,645463.3,Clostridium difficile R20291,705,,putative superoxide dismutase [Mn],CDR20291_1529,1802293,-,645463,sodA
+NC_014659,158799,CDS,sodA2,685727.3,Rhodococcus equi 103S,630,fig|685727.3.peg.155,Superoxide dismutase [Mn] (EC 1.15.1.1),REQ_01550,158170,-,685727,sodA
+NC_014659,158799,CDS,sodA2,685727.3,Rhodococcus equi 103S,630,,superoxide dismutase SodA2,REQ_01550,158170,-,685727,sodA
+NC_014659,263271,CDS,sodA3,685727.3,Rhodococcus equi 103S,630,,superoxide dismutase SodA3,REQ_02340,262642,-,685727,sodA
+NC_014659,150725,CDS,sodA1,685727.3,Rhodococcus equi 103S,639,,superoxide dismutase SodA1,REQ_01460,150087,+,685727,sodA
+NC_014659,4128922,CDS,sodA4,685727.3,Rhodococcus equi 103S,711,fig|685727.3.peg.3890,Superoxide dismutase [Cu-Zn] precursor (EC 1.15.1.1),REQ_38830,4128212,-,685727,sodA
+NC_014659,263271,CDS,sodA3,685727.3,Rhodococcus equi 103S,630,fig|685727.3.peg.234,Superoxide dismutase [Mn] (EC 1.15.1.1),REQ_02340,262642,-,685727,sodA
+NC_014659,4128883,CDS,sodA4,685727.3,Rhodococcus equi 103S,672,,superoxide dismutase SodA4,REQ_38830,4128212,-,685727,sodA
+NC_014659,150725,CDS,sodA1,685727.3,Rhodococcus equi 103S,639,fig|685727.3.peg.146,Superoxide dismutase [Mn/Fe] (EC 1.15.1.1),REQ_01460,150087,+,685727,sodA
+FN543093,166000,CDS,sodA,693216.3,Cronobacter turicensis z3032,621,,Superoxide dismutase [Mn],Ctu_01610,165380,+,693216,sodA
+FN543093,166000,CDS,sodA,693216.3,Cronobacter turicensis z3032,627,fig|693216.3.peg.151,Superoxide dismutase [Mn] (EC 1.15.1.1),Ctu_01610,165374,+,693216,sodA
+NC_015722,420015,CDS,sodA,696127.4,Candidatus Midichloria mitochondrii IricVA,624,fig|696127.4.peg.515,Superoxide dismutase [Fe] (EC 1.15.1.1),midi_00448,419392,-,696127,sodA
+NC_015722,420015,CDS,sodA,696127.4,Candidatus Midichloria mitochondrii IricVA,624,,superoxide dismutase,midi_00448,419392,-,696127,sodA
+NC_013956,116139,CDS,sodA,706191.3,Pantoea ananatis LMG 20103,633,,SodA,PANA_0107,115507,+,706191,sodA
+NC_013956,116139,CDS,sodA,706191.3,Pantoea ananatis LMG 20103,618,fig|706191.3.peg.112,Superoxide dismutase [Mn] (EC 1.15.1.1),PANA_0107,115522,+,706191,sodA
+NC_013971,3746195,CDS,sodA,716540.3,Erwinia amylovora ATCC 49946,627,,superoxide dismutase [Mn],EAM_3427,3745569,-,716540,sodA
+NC_013971,3746186,CDS,sodA,716540.3,Erwinia amylovora ATCC 49946,618,fig|716540.3.peg.3464,Superoxide dismutase [Mn] (EC 1.15.1.1),EAM_3427,3745569,-,716540,sodA
+GG770409,5989069,CDS,sodA,742159.3,Achromobacter piechaudii ATCC 43553,615,fig|742159.3.peg.1298,Superoxide dismutase [Mn] (EC 1.15.1.1),HMPREF0004_5589,5988455,-,742159,sodA
+GG770409,5989129,CDS,sodA,742159.3,Achromobacter piechaudii ATCC 43553,675,,superoxide dismutase,HMPREF0004_5589,5988455,-,742159,sodA
+NC_014147,647078,CDS,sodA,749219.3,Moraxella catarrhalis RH4,618,,superoxide dismutase A,MCR_0637,646461,+,749219,sodA
+NC_014147,647078,CDS,sodA,749219.3,Moraxella catarrhalis RH4,618,fig|749219.3.peg.636,Superoxide dismutase [Mn] (EC 1.15.1.1),MCR_0637,646461,+,749219,sodA
+NC_014318,9314664,CDS,sodA,749927.5,Amycolatopsis mediterranei U32,624,fig|749927.5.peg.8802,Superoxide dismutase [Mn/Fe] (EC 1.15.1.1),AMED_8477,9314041,+,749927,sodA
+NC_014318,9314664,CDS,sodA,749927.5,Amycolatopsis mediterranei U32,624,,superoxide dismutase,AMED_8477,9314041,+,749927,sodA
+NC_014643,1018654,CDS,sodA,762948.4,Rothia dentocariosa ATCC 17931,630,,superoxide dismutase,HMPREF0733_10961,1018025,+,762948,sodA
+NC_014643,1018654,CDS,sodA,762948.4,Rothia dentocariosa ATCC 17931,630,fig|762948.4.peg.938,Superoxide dismutase [Mn/Fe] (EC 1.15.1.1),HMPREF0733_10961,1018025,+,762948,sodA
+NZ_AFII01000001,527333,CDS,sodA,767100.3,Parvimonas sp. oral taxon 110 str. F0139,645,,"superoxide dismutase, Mn",HMPREF9126_0590,526689,+,767100,sodA
+NZ_AFII01000001,527333,CDS,sodA,767100.3,Parvimonas sp. oral taxon 110 str. F0139,645,fig|767100.3.peg.585,Superoxide dismutase [Mn] (EC 1.15.1.1),HMPREF9126_0590,526689,+,767100,sodA
+NC_014550,2167552,CDS,sodA,861360.3,Arthrobacter arilaitensis Re117,630,,superoxide dismutase,AARI_19040,2166923,-,861360,sodA
+NC_014550,2167552,CDS,sodA,861360.3,Arthrobacter arilaitensis Re117,630,fig|861360.3.peg.2034,Superoxide dismutase [Mn] (EC 1.15.1.1),AARI_19040,2166923,-,861360,sodA
+NZ_GL636062,1873313,CDS,sodA,887898.3,Lautropia mirabilis ATCC 51599,633,fig|887898.3.peg.2610,Superoxide dismutase [Mn] (EC 1.15.1.1),HMPREF0551_1598,1872681,+,887898,sodA
+NZ_GL636062,1873313,CDS,sodA,887898.3,Lautropia mirabilis ATCC 51599,633,,,HMPREF0551_1598,1872681,+,887898,sodA
+NZ_GL870929,1127782,CDS,sodA,888741.3,Kingella denitrificans ATCC 33394,627,fig|888741.3.peg.720,Superoxide dismutase [Mn] (EC 1.15.1.1),HMPREF9098_1257,1127156,-,888741,sodA
+NZ_GL870929,1127782,CDS,sodA,888741.3,Kingella denitrificans ATCC 33394,627,,,HMPREF9098_1257,1127156,-,888741,sodA
+NZ_GL732518,886590,CDS,sodA,889201.3,Streptococcus cristatus ATCC 51100,606,,,HMPREF9422_0879,885985,-,889201,sodA
+NZ_GL732518,886590,CDS,sodA,889201.3,Streptococcus cristatus ATCC 51100,606,fig|889201.3.peg.1846,Superoxide dismutase [Mn] (EC 1.15.1.1),HMPREF9422_0879,885985,-,889201,sodA
+NZ_AENN01000011,19874,CDS,sodA,908337.3,Eremococcus coleocola ACS-139-V-Col8,603,,"superoxide dismutase, Mn",HMPREF9257_0323,19272,-,908337,sodA
+NZ_AENN01000011,19874,CDS,sodA,908337.3,Eremococcus coleocola ACS-139-V-Col8,603,fig|908337.3.peg.626,Superoxide dismutase [Mn] (EC 1.15.1.1),HMPREF9257_0323,19272,-,908337,sodA
+NC_014960,2351801,CDS,sodA,926569.3,Anaerolinea thermophila UNI-1,609,fig|926569.3.peg.2164,Superoxide dismutase [Mn] (EC 1.15.1.1),ANT_21010,2351193,-,926569,sodA
+NC_014960,2351801,CDS,sodA,926569.3,Anaerolinea thermophila UNI-1,609,,manganese superoxide dismutase,ANT_21010,2351193,-,926569,sodA

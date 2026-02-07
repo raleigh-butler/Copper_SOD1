@@ -1,0 +1,66 @@
+COPPER-AMYLOID-SOD1 PROJECT METHODOLOGY SUMMARY
+===============================================
+
+OBJECTIVE:
+Systematically extract bacterial gene features across representative genomes to investigate copper sequestration, amyloid cross-seeding, and SOD1 misfolding pathways in Parkinson's disease.
+
+DATA SOURCE:
+- BV-BRC (Bacterial and Viral Bioinformatics Resource Center) API
+- Representative genome dataset (500+ bacterial genomes)
+- Same genome set used in successful Alpha-Synuclein project
+
+SEARCH STRATEGY:
+Three-track comprehensive approach (102 total search terms):
+
+Track 1: Bacterial Amyloids (51 terms)
+- 36 gene terms: csgA, csgB, tasA, psmA, fapA, chpA, etc.
+- 15 functional terms: curli, biofilm matrix protein, functional amyloid, etc.
+- Focus: Cross-seeding potential with human proteins
+
+Track 2: Copper Homeostasis (54 terms)  
+- 36 gene terms: copA, copB, cusA, cusB, cueO, cueR, etc.
+- 18 functional terms: copper transporter, copper efflux, copper chaperone, etc.
+- Focus: Bacterial copper sequestration mechanisms
+
+Track 3: SOD Systems (50 terms)
+- 30 gene terms: sodA, sodB, sodC, katA, katB, ahpC, etc.  
+- 20 functional terms: superoxide dismutase, catalase, oxidative stress, etc.
+- Focus: Antioxidant defenses and metal cofactor dependencies
+
+TECHNICAL IMPLEMENTATION:
+- Script: full_genome_search_parallel_curated_copper_sod.py
+- API: https://www.bv-brc.org/api/genome_feature/
+- Search types: Gene name + functional keyword searches
+- Rate limiting: 0.5-1.0 second delays, exponential backoff
+- Parallelization: ThreadPoolExecutor with conservative settings
+- Error handling: Up to 8 retry attempts per batch
+
+DATA OUTPUT FORMAT:
+- Format: Alpha-Synuclein project style (comprehensive CSV)
+- Filename: copper_sod_comprehensive_results_YYYYMMDD_HHMMSS.csv
+- Structure: One row per gene feature found
+- Fields: search_term, genome_id, success, count, error, accession, patric_id, product, start, end, strand, feature_type, gene, locus_tag, protein_id, function, subsystem
+
+BIOLOGICAL HYPOTHESIS:
+Bacterial amyloids in gut microbiome sequester copper → Reduced copper bioavailability → SOD1 misfolding → Cross-seeding between bacterial and host amyloids → Parkinson's pathology
+
+EXPECTED RESULTS:
+- Features found: 400-1100+ individual gene features
+- Runtime: 2-6 hours for complete analysis
+- Coverage: All representative bacterial genomes
+- Output: Clean, analyzable dataset ready for neural network training
+
+VALIDATION PATH:
+- NCBI taxonomy enrichment (proven methodology from Histidine project)
+- Neural network training (same architecture as successful Histidine model)
+- Experimental validation in SOCK mouse model (SOD1-overexpressing, copper-deficient)
+
+KEY IMPROVEMENTS OVER PREVIOUS APPROACHES:
+1. Comprehensive term coverage (102 vs 5-20 terms)
+2. Clean data format (17 columns vs 700+ sparse matrix)
+3. Full BV-BRC metadata preservation
+4. Production-ready scalability
+5. Proven methodology from Alpha-Synuclein project
+
+COMPARISON TO REFERENCE PROJECT:
+Alpha-Synuclein project achieved 3,819 features across 477 genomes with 14 chaperone-related terms. This copper project expands to 102 terms across three biological systems, expected to yield significantly more comprehensive results for the copper-amyloid-SOD1 interaction network.
